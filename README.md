@@ -1,4 +1,4 @@
-﻿GHI NHỚ NHANH
+﻿--ỨNG DỤNG GHI NHỚ NHANH--
 =========================
 
 MỤC ĐÍCH
